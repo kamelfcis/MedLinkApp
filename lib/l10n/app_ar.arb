@@ -1,0 +1,55 @@
+{
+  "@@locale": "ar",
+  "settingsTitle": "الإعدادات",
+  "profileTitle": "الملف الشخصي",
+  "languageLabel": "اللغة",
+  "englishLabel": "الإنجليزية",
+  "arabicLabel": "العربية",
+  "openProfile": "فتح الملف الشخصي",
+  "emailLabel": "البريد الإلكتروني",
+  "roleLabel": "الدور",
+  "saveChanges": "حفظ التغييرات",
+  "signOut": "تسجيل الخروج",
+  "fullNameLabel": "الاسم الكامل",
+  "phoneNumberLabel": "رقم الهاتف",
+  "nationalIdLabel": "الرقم القومي",
+  "insuranceProviderLabel": "شركة التأمين",
+  "mohLicenseNumberLabel": "رقم ترخيص وزارة الصحة",
+  "specializationLabel": "التخصص",
+  "nationalIdRequired": "الرقم القومي مطلوب.",
+  "mohLicenseRequired": "رقم ترخيص وزارة الصحة مطلوب.",
+  "fullNameRequired": "الاسم الكامل مطلوب.",
+  "invalidPhoneNumber": "يرجى إدخال رقم هاتف صحيح.",
+  "profileUpdatedSuccess": "تم تحديث الملف الشخصي بنجاح.",
+  "pushNotificationsLabel": "إشعارات الهاتف",
+  "pushNotificationsSubtitle": "استقبل تذكيرات المواعيد والتحديثات",
+  "emailNotificationsLabel": "تحديثات البريد الإلكتروني",
+  "emailNotificationsSubtitle": "استقبل تنبيهات الحساب والملف الطبي عبر البريد",
+  "biometricLoginLabel": "تسجيل الدخول البيومتري",
+  "biometricLoginSubtitle": "دخول سريع بالبصمة أو الوجه",
+  "privacyPolicyLabel": "سياسة الخصوصية",
+  "privacyPolicySubtitle": "تعرّف على كيفية حماية بياناتك الطبية",
+  "helpSupportLabel": "المساعدة والدعم",
+  "helpSupportSubtitle": "التواصل مع الدعم والأسئلة الشائعة",
+  "aboutAppLabel": "حول MedLink",
+  "homeTab": "الرئيسية",
+  "appointmentsTab": "المواعيد",
+  "timelineTab": "السجل",
+  "chatsTab": "المحادثات",
+  "welcomePatient": "مرحبا، {name}",
+  "@welcomePatient": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "welcomeDoctor": "مرحبا دكتور {name}",
+  "@welcomeDoctor": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "patientSettingsTileTitle": "الإعدادات",
+  "patientSettingsTileSubtitle": "إدارة الملف الشخصي واللغة",
+  "doctorSettingsTileTitle": "الإعدادات",
+  "doctorSettingsTileSubtitle": "إدارة الحساب واللغة"
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirm your MedLink account</title>
+  </head>
+  <body style="margin:0;padding:0;background:#081a34;font-family:Arial,Helvetica,sans-serif;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:linear-gradient(180deg,#0c2a56 0%,#081a34 100%);padding:28px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:20px;padding:28px;">
+            <tr>
+              <td align="center" style="padding-bottom:14px;">
+                <img
+                  src="https://rshmtdylkiaemrdwbfwu.supabase.co/storage/v1/object/public/email-assets/medlink-logo.png"
+                  alt="MedLink"
+                  width="120"
+                  height="120"
+                  style="display:block;border:0;outline:none;text-decoration:none;border-radius:60px;"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="color:#eaf6ff;font-size:28px;font-weight:700;letter-spacing:0.3px;padding-bottom:10px;">
+                Welcome to MedLink
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="color:#c6dcf7;font-size:15px;line-height:1.7;padding:0 8px 22px;">
+                Your account for <strong>{{ .Email }}</strong> is almost ready.<br />
+                Tap the button below to verify your email and continue in the MedLink app.
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding-bottom:16px;">
+                <a
+                  href="{{ .ConfirmationURL }}"
+                  style="display:inline-block;background:linear-gradient(90deg,#39d1ff 0%,#1ca0f2 100%);color:#04213f;font-weight:700;font-size:15px;text-decoration:none;padding:13px 26px;border-radius:999px;"
+                >
+                  Confirm Email
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="color:#9fc0e4;font-size:12px;line-height:1.7;padding-top:4px;">
+                If the button does not work, open this link:<br />
+                <a href="{{ .ConfirmationURL }}" style="color:#7adfff;">{{ .ConfirmationURL }}</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

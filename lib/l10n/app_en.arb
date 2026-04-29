@@ -1,0 +1,55 @@
+{
+  "@@locale": "en",
+  "settingsTitle": "Settings",
+  "profileTitle": "Profile",
+  "languageLabel": "Language",
+  "englishLabel": "English",
+  "arabicLabel": "Arabic",
+  "openProfile": "Open profile",
+  "emailLabel": "Email",
+  "roleLabel": "Role",
+  "saveChanges": "Save changes",
+  "signOut": "Sign Out",
+  "fullNameLabel": "Full name",
+  "phoneNumberLabel": "Phone number",
+  "nationalIdLabel": "National ID",
+  "insuranceProviderLabel": "Insurance provider",
+  "mohLicenseNumberLabel": "MOH license number",
+  "specializationLabel": "Specialization",
+  "nationalIdRequired": "National ID is required.",
+  "mohLicenseRequired": "MOH license number is required.",
+  "fullNameRequired": "Full name is required.",
+  "invalidPhoneNumber": "Please enter a valid phone number.",
+  "profileUpdatedSuccess": "Profile updated successfully.",
+  "pushNotificationsLabel": "Push notifications",
+  "pushNotificationsSubtitle": "Get reminders for appointments and updates",
+  "emailNotificationsLabel": "Email updates",
+  "emailNotificationsSubtitle": "Receive account and medical alerts by email",
+  "biometricLoginLabel": "Biometric login",
+  "biometricLoginSubtitle": "Unlock quickly with fingerprint/face ID",
+  "privacyPolicyLabel": "Privacy policy",
+  "privacyPolicySubtitle": "Learn how your health data is protected",
+  "helpSupportLabel": "Help and support",
+  "helpSupportSubtitle": "Contact support and FAQs",
+  "aboutAppLabel": "About MedLink",
+  "homeTab": "Home",
+  "appointmentsTab": "Appointments",
+  "timelineTab": "Timeline",
+  "chatsTab": "Chats",
+  "welcomePatient": "Welcome, {name}",
+  "@welcomePatient": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "welcomeDoctor": "Welcome, Dr. {name}",
+  "@welcomeDoctor": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "patientSettingsTileTitle": "Settings",
+  "patientSettingsTileSubtitle": "Manage profile and language",
+  "doctorSettingsTileTitle": "Settings",
+  "doctorSettingsTileSubtitle": "Manage account and language"
+}
