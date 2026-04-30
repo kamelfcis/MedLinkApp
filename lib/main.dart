@@ -14,7 +14,7 @@ Future<void> main() async {
 
   try {
     final bundled = await rootBundle.loadString('assets/env/app.env.example');
-    dotenv.loadFromString(envString: bundled, isOptional: true);
+    dotenv.testLoad(fileInput: bundled);
   } catch (e, st) {
     debugPrint('dotenv load: $e\n$st');
   }

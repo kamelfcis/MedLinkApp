@@ -10,8 +10,9 @@ class PublicProfileConfig {
       defaultValue: '',
     );
     if (fromDefine.trim().isNotEmpty) return fromDefine.trim();
-    final fromDot =
-        (dotenv.env['PUBLIC_PATIENT_PROFILE_BASE_URL'] ?? '').trim();
+    final fromDot = dotenv.isInitialized
+        ? (dotenv.env['PUBLIC_PATIENT_PROFILE_BASE_URL'] ?? '').trim()
+        : '';
     if (fromDot.isNotEmpty) return fromDot;
     return '';
   }

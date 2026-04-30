@@ -4,10 +4,15 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 class SupabaseConfig {
   const SupabaseConfig._();
 
+  static String _dotenv(String key) {
+    if (!dotenv.isInitialized) return '';
+    return (dotenv.env[key] ?? '').trim();
+  }
+
   static String get url {
     const fromDefine = String.fromEnvironment('SUPABASE_URL', defaultValue: '');
     if (fromDefine.trim().isNotEmpty) return fromDefine.trim();
-    return (dotenv.env['SUPABASE_URL'] ?? '').trim();
+    return _dotenv('SUPABASE_URL');
   }
 
   static String get anonKey {
@@ -16,7 +21,7 @@ class SupabaseConfig {
       defaultValue: '',
     );
     if (fromDefine.trim().isNotEmpty) return fromDefine.trim();
-    return (dotenv.env['SUPABASE_ANON_KEY'] ?? '').trim();
+    return _dotenv('SUPABASE_ANON_KEY');
   }
 
   /// Custom deep-link target used by Supabase email confirmation links.
@@ -26,7 +31,7 @@ class SupabaseConfig {
       defaultValue: '',
     );
     if (fromDefine.trim().isNotEmpty) return fromDefine.trim();
-    final fromDot = (dotenv.env['SUPABASE_EMAIL_REDIRECT_TO'] ?? '').trim();
+    final fromDot = _dotenv('SUPABASE_EMAIL_REDIRECT_TO');
     if (fromDot.isNotEmpty) return fromDot;
     return 'medlink://login-callback/email-confirmed';
   }
